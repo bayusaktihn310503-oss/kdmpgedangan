@@ -479,7 +479,7 @@
                             <i class="ph-bold ph-plus-circle"></i>
                             Catat Transaksi Penjualan
                         </h3>
-                        <p class="text-xs text-red-100 mt-0.5">Validasi kuota NIK otomatis khusus Gas LPG 3 Kg (1 tabung / 7 hari)</p>
+                        <p class="text-xs text-red-100 mt-0.5">Khusus penyaluran Gas LPG 3 Kg (Validasi NIK otomatis 1 tabung / 7 hari)</p>
                     </div>
 
                     <form id="form-record-sale" onsubmit="handleSaleSubmit(event)" class="p-6 space-y-4">
@@ -494,11 +494,11 @@
                             </div>
                         </div>
 
-                        <!-- Pilihan Barang -->
+                        <!-- Pilihan Barang (Khusus LPG 3 Kg saja) -->
                         <div>
                             <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Pilih Barang <span class="text-merah-600">*</span></label>
                             <select id="sale-product-id" required="" onchange="updateQuotaPreview()" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium focus:bg-white focus:outline-none focus:ring-2 focus:ring-merah-500/20 focus:border-merah-500">
-                                <!-- Diisi secara dinamis -->
+                                <!-- Diisi secara dinamis (Hanya Gas LPG 3 Kg) -->
                             </select>
                         </div>
 
@@ -524,8 +524,19 @@
                             <p id="nik-helper-note" class="text-[11px] text-slate-500 mt-1">Wajib diisi 16 digit NIK untuk pembelian Gas LPG 3 Kg.</p>
                         </div>
 
-                        <!-- Info Status Kuota & Countdown Real-Time sebelum Submit -->
+                        <!-- Info Status Kuota, Status Pendaftaran & Countdown Real-Time sebelum Submit -->
                         <div id="quota-live-indicator" class="hidden rounded-xl p-3.5 text-xs border"></div>
+
+                        <!-- Kotak Verifikasi Pembelian Pertama (Muncul hanya jika NIK belum terdaftar) -->
+                        <div id="first-purchase-verify-box" class="hidden rounded-xl p-3.5 bg-amber-50 border-2 border-amber-300 text-amber-950 animate-pop-in">
+                            <label for="sale-first-purchase-verify" class="flex items-start gap-2.5 cursor-pointer select-none">
+                                <input type="checkbox" id="sale-first-purchase-verify" class="w-4 h-4 mt-0.5 rounded text-merah-600 focus:ring-merah-500 border-amber-400 shrink-0">
+                                <span class="text-xs leading-relaxed">
+                                    <strong class="block text-amber-900">Verifikasi Pembelian Pertama di KDMP Gedangan</strong>
+                                    NIK ini belum ada di data KDMP Gedangan. Saya sebagai admin memverifikasi bahwa ini adalah pembelian Gas LPG 3 Kg pertama kali di KDMP Gedangan untuk NIK tersebut.
+                                </span>
+                            </label>
+                        </div>
 
                         <!-- Jumlah Beli & Total Harga -->
                         <div class="grid grid-cols-2 gap-3 items-end">
@@ -1166,6 +1177,12 @@
             return name.includes('lpg') || name.includes('gas 3');
         }
 
+        function isNikRegisteredForLpg(nik) {
+            const cleanNik = String(nik || '').trim();
+            if (!/^\d{16}$/.test(cleanNik)) return false;
+            return sales.some(s => isLpgTransaction(s) && String(s.nik).trim() === cleanNik);
+        }
+
         /**
          * INISIALISASI APLIKASI & SINKRONISASI CLOUD
          */
@@ -1625,13 +1642,11 @@
 
             btnReset.classList.remove('hidden');
 
-            // Cari semua transaksi untuk NIK tersebut di database
             const nikAllSales = sales.filter(s => String(s.nik).trim() === nik);
             const lpgSalesForNik = nikAllSales
                 .filter(s => isLpgTransaction(s))
                 .sort((a, b) => getTransactionTimestampMs(b) - getTransactionTimestampMs(a));
 
-            // Jika NIK belum pernah terdata sebagai konsumen Gas LPG 3 Kg di database
             if (lpgSalesForNik.length === 0) {
                 resultBox.classList.add('hidden');
                 document.getElementById('unregistered-nik-display').textContent = nik;
@@ -1733,7 +1748,6 @@
                 `;
             }
 
-            // Tabel Riwayat Pembelian untuk NIK ini
             document.getElementById('result-history-count').textContent = `${nikAllSales.length} Transaksi`;
             const tbody = document.getElementById('result-history-tbody');
 
@@ -2451,13 +2465,18 @@
             const filterSelect = document.getElementById('sales-filter-product');
             const currentVal = select.value;
 
-            select.innerHTML = products.map(p => {
-                const badge = isLpgTransaction(p) ? '[SUBSIDI - WAJIB NIK] ' : '';
-                return `<option value="${p.id}">${badge}${p.name} — ${formatRupiah(p.price)} (Sisa: ${p.stock})</option>`;
-            }).join('');
+            // UPDATE: Pilihan barang di form Catat Penjualan HANYA Gas LPG 3 Kg saja
+            const lpgProducts = products.filter(p => isLpgTransaction(p));
 
-            if (currentVal && products.some(p => p.id === currentVal)) {
-                select.value = currentVal;
+            if (lpgProducts.length > 0) {
+                select.innerHTML = lpgProducts.map(p => {
+                    return `<option value="${p.id}">[SUBSIDI - WAJIB NIK] ${p.name} — ${formatRupiah(p.price)} (Sisa: ${p.stock})</option>`;
+                }).join('');
+                if (currentVal && lpgProducts.some(p => p.id === currentVal)) {
+                    select.value = currentVal;
+                }
+            } else {
+                select.innerHTML = `<option value="">Produk Gas LPG 3 Kg belum tersedia</option>`;
             }
 
             const currentFilterVal = filterSelect.value;
@@ -2498,7 +2517,6 @@
                 };
             }
 
-            // Hanya Gas LPG 3 Kg yang memiliki batasan kuota NIK (1 tabung / 1 minggu / 7 hari)
             if (isLpgTransaction(product)) {
                 if (!/^\d{16}$/.test(nik)) {
                     return {
@@ -2541,7 +2559,6 @@
                 }
             }
 
-            // Beras SPHP, MINYAKITA, dan barang lain: Tanpa batasan kuota
             return { valid: true };
         }
 
@@ -2555,6 +2572,8 @@
             const nik = nikInput.value.trim();
             const dateStr = document.getElementById('sale-date').value || getTodayString();
             const indicator = document.getElementById('quota-live-indicator');
+            const verifyBox = document.getElementById('first-purchase-verify-box');
+            const verifyCheckbox = document.getElementById('sale-first-purchase-verify');
             const alertBox = document.getElementById('sale-validation-alert');
 
             alertBox.classList.add('hidden');
@@ -2562,6 +2581,8 @@
             if (!product) {
                 document.getElementById('sale-total-price').textContent = 'Rp 0';
                 indicator.classList.add('hidden');
+                verifyBox.classList.add('hidden');
+                if (verifyCheckbox) verifyCheckbox.checked = false;
                 return;
             }
 
@@ -2574,22 +2595,68 @@
 
                 indicator.classList.remove('hidden');
                 if (nik.length === 16) {
+                    const existingLpgTx = sales
+                        .filter(s => isLpgTransaction(s) && String(s.nik).trim() === nik)
+                        .sort((a, b) => getTransactionTimestampMs(b) - getTransactionTimestampMs(a));
+                    const isRegistered = existingLpgTx.length > 0;
                     const check = validateSubsidyQuota(product, nik, qty, dateStr);
-                    if (check.valid) {
-                        indicator.className = 'rounded-xl p-3.5 text-xs border bg-emerald-50 border-emerald-200 text-emerald-800';
-                        indicator.innerHTML = `<div class="flex items-center gap-2 font-bold"><i class="ph-fill ph-check-circle text-emerald-600 text-base"></i> NIK ${nik} Memenuhi Syarat Kuota Gas LPG 3 Kg (Tersedia 1 Tabung / Minggu)</div>`;
+
+                    if (isRegistered) {
+                        // NIK sudah pernah terdaftar di KDMP Gedangan
+                        verifyBox.classList.add('hidden');
+                        if (verifyCheckbox) verifyCheckbox.checked = false;
+
+                        const lastBuyerName = existingLpgTx[0].buyerName || '-';
+
+                        if (check.valid) {
+                            indicator.className = 'rounded-xl p-3.5 text-xs border bg-emerald-50 border-emerald-200 text-emerald-800';
+                            indicator.innerHTML = `
+                                <div class="flex items-start gap-2">
+                                    <i class="ph-fill ph-check-circle text-emerald-600 text-lg shrink-0 mt-0.5"></i>
+                                    <div>
+                                        <span class="font-bold block">Pelanggan Sudah Pernah Mendaftar di KDMP Gedangan untuk Pembelian Gas LPG 3 Kg</span>
+                                        <span class="mt-0.5 block">Nama terdaftar: <strong>${lastBuyerName}</strong> • NIK <strong>${nik}</strong> memenuhi syarat kuota (tersedia 1 tabung / minggu).</span>
+                                    </div>
+                                </div>`;
+                        } else {
+                            indicator.className = 'rounded-xl p-3.5 text-xs border bg-red-50 border-red-200 text-red-800';
+                            const countdownPart = check.unlockMs
+                                ? `<div class="mt-1.5 font-mono font-bold text-merah-700 bg-white px-2.5 py-1.5 rounded-lg border border-red-200 inline-block">Sisa Tunggu: <span data-countdown-unlock="${check.unlockMs}" data-countdown-mode="inline">${formatCountdownDHMS(check.unlockMs - Date.now()).text}</span></div>`
+                                : '';
+                            indicator.innerHTML = `
+                                <div class="flex items-start gap-2">
+                                    <i class="ph-fill ph-warning-circle text-merah-600 text-lg shrink-0 mt-0.5"></i>
+                                    <div>
+                                        <span class="font-bold block text-merah-800">Pelanggan Sudah Pernah Mendaftar di KDMP Gedangan untuk Pembelian Gas LPG 3 Kg</span>
+                                        <span class="font-semibold block mt-0.5">${check.title}</span>
+                                        <span class="mt-0.5 block">${check.message}</span>
+                                        ${countdownPart}
+                                    </div>
+                                </div>`;
+                        }
                     } else {
-                        indicator.className = 'rounded-xl p-3.5 text-xs border bg-red-50 border-red-200 text-red-800';
-                        const countdownPart = check.unlockMs
-                            ? `<div class="mt-1.5 font-mono font-bold text-merah-700 bg-white px-2.5 py-1.5 rounded-lg border border-red-200 inline-block">Sisa Tunggu: <span data-countdown-unlock="${check.unlockMs}" data-countdown-mode="inline">${formatCountdownDHMS(check.unlockMs - Date.now()).text}</span></div>`
-                            : '';
-                        indicator.innerHTML = `<div class="flex items-start gap-2"><i class="ph-fill ph-warning-circle text-merah-600 text-base shrink-0 mt-0.5"></i><div><span class="font-bold block">${check.title}</span><span class="mt-0.5 block">${check.message}</span>${countdownPart}</div></div>`;
+                        // NIK belum ada data -> minta admin verifikasi centang pembelian pertama kali
+                        indicator.className = 'rounded-xl p-3.5 text-xs border bg-blue-50 border-blue-200 text-blue-900';
+                        indicator.innerHTML = `
+                            <div class="flex items-start gap-2">
+                                <i class="ph-fill ph-user-plus text-blue-600 text-lg shrink-0 mt-0.5"></i>
+                                <div>
+                                    <span class="font-bold block">Data NIK Belum Ada di KDMP Gedangan</span>
+                                    <span class="mt-0.5 block">NIK <strong>${nik}</strong> belum pernah tercatat untuk pembelian Gas LPG 3 Kg. Silakan centang verifikasi pembelian pertama di bawah ini untuk melanjutkan.</span>
+                                </div>
+                            </div>`;
+
+                        verifyBox.classList.remove('hidden');
                     }
                 } else {
+                    verifyBox.classList.add('hidden');
+                    if (verifyCheckbox) verifyCheckbox.checked = false;
                     indicator.className = 'rounded-xl p-3.5 text-xs border bg-amber-50 border-amber-200 text-amber-800';
-                    indicator.innerHTML = `<div class="flex items-center gap-2 font-medium"><i class="ph-fill ph-info text-amber-600 text-base"></i> Aturan Gas LPG 3 Kg: Maksimal <strong>1 tabung per 1 NIK dalam 1 minggu (7 hari)</strong>. Masukkan 16 digit NIK untuk mengecek kuota.</div>`;
+                    indicator.innerHTML = `<div class="flex items-center gap-2 font-medium"><i class="ph-fill ph-info text-amber-600 text-base"></i> Aturan Gas LPG 3 Kg: Maksimal <strong>1 tabung per 1 NIK dalam 1 minggu (7 hari)</strong>. Masukkan 16 digit NIK untuk mengecek status pendaftaran &amp; kuota.</div>`;
                 }
             } else {
+                verifyBox.classList.add('hidden');
+                if (verifyCheckbox) verifyCheckbox.checked = false;
                 nikInput.required = false;
                 nikLabel.innerHTML = 'Nomor NIK KTP (Opsional)';
                 nikHelper.textContent = 'Beras SPHP, MINYAKITA, dan sembako lainnya bebas dibeli tanpa batasan NIK.';
@@ -2611,6 +2678,7 @@
             const nik = document.getElementById('sale-nik').value.trim();
             const productId = document.getElementById('sale-product-id').value;
             const qty = parseInt(document.getElementById('sale-qty').value, 10) || 0;
+            const verifyCheckbox = document.getElementById('sale-first-purchase-verify');
 
             const productIndex = products.findIndex(p => p.id === productId);
             if (productIndex === -1) return;
@@ -2623,17 +2691,23 @@
                 alertBox.classList.remove('hidden');
                 return;
             }
-            if (!isLpg && nik.length > 0 && !/^\d{16}$/.test(nik)) {
-                alertTitle.textContent = 'Format Nomor NIK Tidak Valid';
-                alertMsg.textContent = 'Jika diisi, Nomor NIK harus terdiri dari 16 digit angka (atau kosongkan).';
+
+            if (qty <= 0) {
+                alertTitle.textContent = 'Jumlah Tidak Valid';
+                alertMsg.textContent = 'Jumlah pembelian minimal 1 tabung.';
                 alertBox.classList.remove('hidden');
                 return;
             }
-            if (qty <= 0) {
-                alertTitle.textContent = 'Jumlah Tidak Valid';
-                alertMsg.textContent = 'Jumlah pembelian minimal 1 pcs.';
-                alertBox.classList.remove('hidden');
-                return;
+
+            // Wajib verifikasi centang jika NIK belum ada data di KDMP Gedangan
+            if (isLpg && !isNikRegisteredForLpg(nik)) {
+                if (!verifyCheckbox || !verifyCheckbox.checked) {
+                    alertTitle.textContent = 'Wajib Verifikasi Pembelian Pertama';
+                    alertMsg.textContent = `Data NIK ${nik} belum ada di KDMP Gedangan. Harap centang kotak verifikasi pembelian pertama di KDMP Gedangan terlebih dahulu sebelum menyimpan transaksi.`;
+                    alertBox.classList.remove('hidden');
+                    showToast('Perlu Verifikasi Centang', 'Centang verifikasi pembelian pertama untuk NIK baru.', 'warning');
+                    return;
+                }
             }
 
             const validation = validateSubsidyQuota(product, nik, qty, dateStr);
@@ -2677,6 +2751,7 @@
             document.getElementById('sale-nik').value = '';
             document.getElementById('sale-qty').value = 1;
             document.getElementById('nik-counter').textContent = '0/16';
+            if (verifyCheckbox) verifyCheckbox.checked = false;
 
             populateSaleProductSelect();
             renderSalesHistory();
