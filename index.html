@@ -122,7 +122,7 @@
     </header>
 
     <!-- ===================================================================== -->
-    <!-- VIEW 1: HALAMAN BERANDA (KATALOG PUBLIK & CEK KUOTA LPG WARGA)        -->
+    <!-- VIEW 1: HALAMAN BERANDA (KATALOG PUBLIK & CEK KUOTA SUBSIDI WARGA)    -->
     <!-- ===================================================================== -->
     <main id="view-public" class="flex-1">
         <!-- Hero / Banner Informasi Koperasi -->
@@ -133,13 +133,13 @@
                     <div class="lg:col-span-7 space-y-4">
                         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-sm border border-white/25 text-xs font-semibold tracking-wide uppercase">
                             <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                            Pangkalan Resmi Sembako &amp; Gas LPG 3 Kg Desa
+                            Pangkalan Resmi Sembako &amp; Barang Subsidi Desa
                         </div>
                         <h2 class="font-display text-2xl sm:text-4xl font-extrabold leading-tight">
-                            Melayani Kebutuhan Pokok &amp; Distribusi Gas LPG 3 Kg Warga Gedangan
+                            Melayani Kebutuhan Pokok &amp; Distribusi Barang Subsidi Warga Gedangan
                         </h2>
                         <p class="text-red-100 text-sm sm:text-base max-w-2xl leading-relaxed">
-                            Transparansi stok barang secara real-time untuk masyarakat Desa Gedangan, Kecamatan Wirosari, Kabupaten Grobogan. Penyaluran Gas LPG 3 Kg bersubsidi tepat sasaran berbasis NIK.
+                            Transparansi stok barang secara real-time untuk masyarakat Desa Gedangan, Kecamatan Wirosari, Kabupaten Grobogan. Penyaluran Gas LPG 3 Kg, MINYAKITA, dan Beras Kita tepat sasaran.
                         </p>
                         
                         <!-- Info Kontak, Alamat & Tombol Brosur -->
@@ -167,18 +167,22 @@
                                     <i class="ph-fill ph-info text-xl"></i>
                                 </div>
                                 <div>
-                                    <h3 class="font-display font-bold text-slate-900 text-base">Ketentuan Pembelian Koperasi</h3>
-                                    <p class="text-xs text-slate-500">Wajib menunjukkan KTP asli untuk pembelian Gas LPG 3 Kg</p>
+                                    <h3 class="font-display font-bold text-slate-900 text-base">Ketentuan Pembelian Subsidi</h3>
+                                    <p class="text-xs text-slate-500">Wajib menunjukkan KTP asli untuk pembelian barang subsidi</p>
                                 </div>
                             </div>
                             <ul class="space-y-2.5 text-xs sm:text-sm">
-                                <li class="flex items-start gap-2.5 bg-red-50/70 p-3 rounded-xl border border-merah-200">
+                                <li class="flex items-start gap-2.5 bg-red-50/70 p-2.5 rounded-xl border border-merah-200">
                                     <span class="px-2 py-0.5 rounded-md bg-merah-600 text-white font-bold text-xs shrink-0 mt-0.5">LPG 3 Kg</span>
-                                    <span class="text-slate-800">Dibatasi maksimal <strong>1 tabung per 1 NIK</strong> dalam jangka waktu <strong>1 minggu (7 hari)</strong>.</span>
+                                    <span class="text-slate-800">Maksimal <strong>1 tabung per 1 KK</strong> dalam <strong>1 minggu (7 hari)</strong>.</span>
                                 </li>
-                                <li class="flex items-start gap-2.5 bg-emerald-50/60 p-3 rounded-xl border border-emerald-200/80">
-                                    <span class="px-2 py-0.5 rounded-md bg-emerald-600 text-white font-bold text-xs shrink-0 mt-0.5">Beras &amp; Minyak</span>
-                                    <span class="text-slate-700"><strong>Beras SPHP</strong>, <strong>MINYAKITA</strong>, dan sembako lainnya <strong>tanpa batasan kuota</strong> (selama persediaan stok masih ada).</span>
+                                <li class="flex items-start gap-2.5 bg-amber-50/70 p-2.5 rounded-xl border border-amber-200">
+                                    <span class="px-2 py-0.5 rounded-md bg-amber-600 text-white font-bold text-xs shrink-0 mt-0.5">MINYAKITA</span>
+                                    <span class="text-slate-800">Maksimal <strong>1 pcs per 1 NIK KTP</strong> dalam <strong>1 minggu (7 hari)</strong>.</span>
+                                </li>
+                                <li class="flex items-start gap-2.5 bg-emerald-50/70 p-2.5 rounded-xl border border-emerald-200">
+                                    <span class="px-2 py-0.5 rounded-md bg-emerald-600 text-white font-bold text-xs shrink-0 mt-0.5">Beras Kita</span>
+                                    <span class="text-slate-800">Maksimal <strong>1 pcs kemasan 5 Kg per 1 NIK KTP</strong> dalam <strong>1 minggu (7 hari)</strong>.</span>
                                 </li>
                             </ul>
                         </div>
@@ -188,7 +192,7 @@
         </section>
 
         <!-- ================================================================= -->
-        <!-- PANEL WARGA: CEK MASA TUNGGU & KUOTA GAS LPG 3 KG (BERBASIS NIK)  -->
+        <!-- PANEL WARGA: CEK MASA TUNGGU & KUOTA SUBSIDI (BERBASIS NIK)       -->
         <!-- ================================================================= -->
         <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-6 relative z-20">
             <div class="bg-white rounded-2xl border border-slate-200 shadow-lg overflow-hidden">
@@ -198,8 +202,8 @@
                             <i class="ph-bold ph-identification-card text-xl"></i>
                         </div>
                         <div>
-                            <h3 class="font-display font-bold text-base sm:text-lg">Cek Masa Tunggu &amp; Kuota Gas LPG 3 Kg Warga</h3>
-                            <p class="text-xs text-slate-300">Masukkan 16 digit NIK KTP Anda untuk mengetahui status kuota dan hitung mundur waktu pembelian berikutnya</p>
+                            <h3 class="font-display font-bold text-base sm:text-lg">Cek Masa Tunggu &amp; Kuota Subsidi Warga</h3>
+                            <p class="text-xs text-slate-300">Masukkan 16 digit NIK KTP untuk mengecek kuota Gas LPG 3 Kg, MINYAKITA, &amp; Beras Kita</p>
                         </div>
                     </div>
                     <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-[11px] font-semibold text-emerald-300 self-start sm:self-auto">
@@ -220,7 +224,7 @@
                         <div class="md:col-span-4 flex gap-2">
                             <button type="submit" id="btn-public-check-quota" class="flex-1 py-3 px-5 rounded-xl bg-merah-600 hover:bg-merah-700 active:scale-[0.99] text-white font-bold text-sm shadow-md shadow-merah-600/20 transition flex items-center justify-center gap-2">
                                 <i class="ph-bold ph-magnifying-glass text-lg"></i>
-                                <span>Cek Status NIK</span>
+                                <span>Cek Kuota Subsidi</span>
                             </button>
                             <button type="button" id="btn-reset-public-quota" onclick="resetPublicQuotaCheck()" class="hidden px-4 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-600 font-semibold text-sm transition" title="Tutup Hasil">
                                 <i class="ph-bold ph-x"></i>
@@ -243,21 +247,21 @@
                             <div class="flex-1">
                                 <span class="inline-block px-2.5 py-0.5 rounded-md bg-amber-200 text-amber-900 text-[11px] font-extrabold uppercase tracking-wider mb-1">Status Database NIK</span>
                                 <h4 class="font-display font-extrabold text-base sm:text-lg text-amber-950">
-                                    NIK BELUM TERDAFTAR SEBAGAI KONSUMEN GAS LPG 3 KG KDMP GEDANGAN
+                                    NIK BELUM PERNAH TERCATAT DI KDMP GEDANGAN
                                 </h4>
                                 <p class="text-xs sm:text-sm text-amber-800 mt-1 leading-relaxed">
-                                    Nomor NIK <strong id="unregistered-nik-display" class="font-mono"></strong> belum tercatat dalam database konsumen Gas LPG 3 Kg Koperasi Desa Merah Putih Gedangan. Silakan datang langsung ke pangkalan dengan membawa KTP asli untuk pendataan konsumen.
+                                    Nomor NIK <strong id="unregistered-nik-display" class="font-mono"></strong> belum memiliki riwayat transaksi subsidi (Gas LPG 3 Kg, MINYAKITA, maupun Beras Kita). Silakan datang langsung ke koperasi dengan membawa KTP asli untuk pendataan.
                                 </p>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Hasil Pengecekan Kuota & Countdown Gas LPG 3 Kg Warga -->
+                    <!-- Hasil Pengecekan Kuota & Countdown Subsidi Warga -->
                     <div id="public-quota-result" class="hidden mt-6 pt-6 border-t border-slate-200 space-y-6 animate-pop-in">
                         <!-- Header Identitas Warga -->
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200/80">
                             <div>
-                                <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Data Konsumen Gas LPG 3 Kg Terdaftar</span>
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-slate-400">Data Konsumen Subsidi Terdaftar</span>
                                 <h4 id="result-citizen-name" class="font-display font-bold text-lg text-slate-900 mt-0.5">-</h4>
                                 <p id="result-citizen-ids" class="text-xs font-mono text-slate-600 mt-0.5">NIK: -</p>
                             </div>
@@ -269,12 +273,12 @@
                             </div>
                         </div>
 
-                        <!-- Kartu Status & Countdown Gas LPG 3 Kg -->
-                        <div id="result-lpg-status-box">
+                        <!-- Grid 3 Kartu Status Kuota Subsidi (Gas LPG, MINYAKITA, Beras Kita) -->
+                        <div id="result-subsidy-cards-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4">
                             <!-- Diisi secara dinamis oleh JS -->
                         </div>
 
-                        <!-- Tabel Riwayat Pembelian Gas LPG 3 Kg Warga -->
+                        <!-- Tabel Riwayat Pembelian Subsidi Warga -->
                         <div>
                             <div class="flex items-center justify-between mb-3">
                                 <h5 class="font-display font-bold text-sm text-slate-800 flex items-center gap-2">
@@ -394,7 +398,7 @@
                     <span class="px-2.5 py-0.5 rounded-md bg-merah-100 text-merah-700 text-xs font-bold uppercase tracking-wider">Panel Pengurus</span>
                     <span class="text-xs text-slate-400">• Koperasi Desa Merah Putih Gedangan</span>
                 </div>
-                <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mt-1">Dashboard Administrasi &amp; Penyaluran Gas LPG 3 Kg</h2>
+                <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mt-1">Dashboard Administrasi &amp; Penyaluran Subsidi</h2>
             </div>
 
             <!-- Admin Sub-navigation Tabs -->
@@ -421,7 +425,7 @@
         </div>
 
         <!-- ================================================================= -->
-        <!-- TAB ADMIN A: PENCATATAN PENJUALAN & VALIDASI KUOTA LPG 3 KG       -->
+        <!-- TAB ADMIN A: PENCATATAN PENJUALAN & VALIDASI KUOTA SUBSIDI        -->
         <!-- ================================================================= -->
         <section id="admin-tab-sales" class="space-y-6">
             <!-- Ringkasan Penjualan Hari Ini -->
@@ -461,13 +465,13 @@
 
                 <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-sm">
                     <div class="flex items-center justify-between">
-                        <span class="text-xs font-semibold text-slate-500 uppercase">Barang Non-LPG Hari Ini</span>
+                        <span class="text-xs font-semibold text-slate-500 uppercase">Beras &amp; Minyakita (7 Hari)</span>
                         <div class="w-8 h-8 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center">
                             <i class="ph-bold ph-grains"></i>
                         </div>
                     </div>
                     <p id="sales-stat-sembako" class="font-display text-2xl font-extrabold text-slate-900 mt-2">0 Pcs</p>
-                    <p class="text-xs text-slate-400 mt-1">Beras SPHP, Minyakita &amp; Umum</p>
+                    <p class="text-xs text-slate-400 mt-1">Tersalur dalam 7 hari terakhir</p>
                 </div>
             </div>
 
@@ -479,7 +483,7 @@
                             <i class="ph-bold ph-plus-circle"></i>
                             Catat Transaksi Penjualan
                         </h3>
-                        <p class="text-xs text-red-100 mt-0.5">Khusus penyaluran Gas LPG 3 Kg (Validasi NIK otomatis 1 tabung / 7 hari)</p>
+                        <p class="text-xs text-red-100 mt-0.5">Penyaluran Gas LPG 3 Kg, Beras Kita &amp; MINYAKITA (Validasi NIK otomatis 1 pcs / 7 hari)</p>
                     </div>
 
                     <form id="form-record-sale" onsubmit="handleSaleSubmit(event)" class="p-6 space-y-4">
@@ -494,11 +498,11 @@
                             </div>
                         </div>
 
-                        <!-- Pilihan Barang (Khusus LPG 3 Kg saja) -->
+                        <!-- Pilihan Barang (LPG 3 Kg, Beras Kita, MINYAKITA) -->
                         <div>
                             <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Pilih Barang <span class="text-merah-600">*</span></label>
                             <select id="sale-product-id" required="" onchange="updateQuotaPreview()" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium focus:bg-white focus:outline-none focus:ring-2 focus:ring-merah-500/20 focus:border-merah-500">
-                                <!-- Diisi secara dinamis (Hanya Gas LPG 3 Kg) -->
+                                <!-- Diisi secara dinamis -->
                             </select>
                         </div>
 
@@ -521,19 +525,19 @@
                                 <span id="nik-counter" class="text-[11px] font-mono text-slate-400">0/16</span>
                             </div>
                             <input type="text" id="sale-nik" maxlength="16" inputmode="numeric" required="" oninput="handleDigitInput(this, 'nik-counter'); updateQuotaPreview();" placeholder="Masukkan 16 digit NIK KTP" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm font-mono focus:bg-white focus:outline-none focus:ring-2 focus:ring-merah-500/20 focus:border-merah-500">
-                            <p id="nik-helper-note" class="text-[11px] text-slate-500 mt-1">Wajib diisi 16 digit NIK untuk pembelian Gas LPG 3 Kg.</p>
+                            <p id="nik-helper-note" class="text-[11px] text-slate-500 mt-1">Wajib diisi 16 digit NIK untuk pembelian barang subsidi.</p>
                         </div>
 
                         <!-- Info Status Kuota, Status Pendaftaran & Countdown Real-Time sebelum Submit -->
                         <div id="quota-live-indicator" class="hidden rounded-xl p-3.5 text-xs border"></div>
 
-                        <!-- Kotak Verifikasi Pembelian Pertama (Muncul hanya jika NIK belum terdaftar) -->
+                        <!-- Kotak Verifikasi Pembelian Pertama (Muncul hanya jika NIK belum terdaftar untuk barang tsb) -->
                         <div id="first-purchase-verify-box" class="hidden rounded-xl p-3.5 bg-amber-50 border-2 border-amber-300 text-amber-950 animate-pop-in">
                             <label for="sale-first-purchase-verify" class="flex items-start gap-2.5 cursor-pointer select-none">
                                 <input type="checkbox" id="sale-first-purchase-verify" class="w-4 h-4 mt-0.5 rounded text-merah-600 focus:ring-merah-500 border-amber-400 shrink-0">
                                 <span class="text-xs leading-relaxed">
                                     <strong class="block text-amber-900">Verifikasi Pembelian Pertama di KDMP Gedangan</strong>
-                                    NIK ini belum ada di data KDMP Gedangan. Saya sebagai admin memverifikasi bahwa ini adalah pembelian Gas LPG 3 Kg pertama kali di KDMP Gedangan untuk NIK tersebut.
+                                    NIK ini belum ada di data KDMP Gedangan untuk barang ini. Saya sebagai admin memverifikasi bahwa ini adalah pembelian pertama kali untuk NIK tersebut.
                                 </span>
                             </label>
                         </div>
@@ -562,8 +566,8 @@
                     <div class="p-5 sm:p-6 border-b border-slate-100">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
                             <div>
-                                <h3 class="font-display font-bold text-lg text-slate-900">Arsip Riwayat Penjualan &amp; Countdown LPG</h3>
-                                <p class="text-xs text-slate-500">Hitung mundur masa tunggu pembelian Gas LPG 3 Kg berjalan otomatis real-time</p>
+                                <h3 class="font-display font-bold text-lg text-slate-900">Arsip Riwayat Penjualan &amp; Countdown</h3>
+                                <p class="text-xs text-slate-500">Hitung mundur masa tunggu 7 hari untuk LPG, Minyakita, dan Beras Kita berjalan otomatis real-time</p>
                             </div>
                             <div class="flex flex-wrap items-center gap-2 self-start sm:self-auto">
                                 <span id="sales-filtered-badge" class="inline-flex items-center px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-700">
@@ -595,6 +599,8 @@
                                 <select id="sales-filter-product" onchange="renderSalesHistory()" class="w-full px-3 py-2 bg-slate-50 border border-slate-200 rounded-xl text-xs focus:bg-white focus:outline-none focus:border-merah-500">
                                     <option value="ALL">Semua Jenis Barang</option>
                                     <option value="LPG_ONLY">Hanya Gas LPG 3 Kg</option>
+                                    <option value="MINYAKITA_ONLY">Hanya MINYAKITA</option>
+                                    <option value="BERAS_ONLY">Hanya Beras Kita</option>
                                 </select>
                             </div>
                             <div class="sm:col-span-3 flex gap-1.5">
@@ -635,7 +641,7 @@
             <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div>
                     <h3 class="font-display font-bold text-lg text-slate-900">Daftar Barang Koperasi</h3>
-                    <p class="text-xs text-slate-500">Pembatasan kuota NIK hanya aktif untuk Gas LPG 3 Kg; Beras SPHP dan Minyakita dijual bebas tanpa batasan</p>
+                    <p class="text-xs text-slate-500">Aturan subsidi otomatis aktif untuk Gas LPG 3 Kg, MINYAKITA, dan Beras Kita (5 Kg)</p>
                 </div>
                 <div class="flex flex-wrap items-center gap-2">
                     <button onclick="openProductModal()" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-merah-600 hover:bg-merah-700 text-white font-semibold text-sm shadow-sm shadow-merah-600/20 transition">
@@ -873,7 +879,7 @@
 
                 <div>
                     <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Nama Barang <span class="text-merah-600">*</span></label>
-                    <input type="text" id="prod-name" required="" placeholder="Contoh: Beras Premium 5 Kg" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:bg-white focus:outline-none focus:border-merah-500">
+                    <input type="text" id="prod-name" required="" placeholder="Contoh: Beras Kita 5 Kg" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:bg-white focus:outline-none focus:border-merah-500">
                 </div>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -890,7 +896,9 @@
                         <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Aturan Pembatasan</label>
                         <select id="prod-subsidy-rule" class="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-sm focus:bg-white focus:outline-none focus:border-merah-500">
                             <option value="NONE">Tanpa Batasan (Bebas Beli)</option>
-                            <option value="LPG_WEEKLY">Gas LPG 3 Kg (Max 1 / NIK / 7 Hari)</option>
+                            <option value="LPG_WEEKLY">Gas LPG 3 Kg (Max 1 / KK / 7 Hari)</option>
+                            <option value="MINYAKITA_WEEKLY">MINYAKITA (Max 1 / NIK / 7 Hari)</option>
+                            <option value="BERAS_WEEKLY">Beras Kita 5 Kg (Max 1 / NIK / 7 Hari)</option>
                         </select>
                     </div>
                 </div>
@@ -963,11 +971,11 @@
         const SPREADSHEET_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbws4wnDy-_ShhFhme33uICa-XtYUiyUzpRv6HVEqUtK5lzE5lmNYe6Uekfpj9Wdt8J8/exec";
 
         const STORAGE_KEYS = {
-            PRODUCTS_META: 'kdmp_gedangan_products_meta_v6',
-            SALES: 'kdmp_gedangan_sales_v6',
-            BROCHURE: 'kdmp_gedangan_brochure_v6',
-            AUTH: 'kdmp_gedangan_admin_session_v6',
-            AUTO_EXCEL: 'kdmp_gedangan_auto_excel_v6'
+            PRODUCTS_META: 'kdmp_gedangan_products_meta_v7',
+            SALES: 'kdmp_gedangan_sales_v7',
+            BROCHURE: 'kdmp_gedangan_brochure_v7',
+            AUTH: 'kdmp_gedangan_admin_session_v7',
+            AUTO_EXCEL: 'kdmp_gedangan_auto_excel_v7'
         };
 
         const SEVEN_DAYS_MS = 7 * 24 * 60 * 60 * 1000;
@@ -985,7 +993,7 @@
                 iconSvg = `
                     <rect x="155" y="65" width="90" height="120" rx="12" fill="#ffffff" stroke="#d97706" stroke-width="4"/>
                     <path d="M155 95 L245 95 L245 145 L155 145 Z" fill="#fef3c7"/>
-                    <text x="200" y="118" font-family="sans-serif" font-size="14" font-weight="800" fill="#b45309" text-anchor="middle">BERAS SPHP</text>
+                    <text x="200" y="118" font-family="sans-serif" font-size="14" font-weight="800" fill="#b45309" text-anchor="middle">BERAS KITA</text>
                     <text x="200" y="136" font-family="sans-serif" font-size="12" font-weight="bold" fill="#15803d" text-anchor="middle">BULOG • 5 KG</text>
                 `;
             } else if (iconType === 'minyak') {
@@ -1028,27 +1036,27 @@
                 price: 18000,
                 stock: 35,
                 unit: 'Tabung',
-                image: createProductIllustration('#ecfdf5', '#10b981', 'GAS LPG 3 KG SUBSIDI', 'Maks. 1 Tabung / NIK / 1 Minggu', 'lpg')
+                image: createProductIllustration('#ecfdf5', '#10b981', 'GAS LPG 3 KG SUBSIDI', 'Maks. 1 Tabung / KK / 1 Minggu', 'lpg')
             },
             {
-                id: 'prod-beras-sphp',
-                name: 'Beras SPHP 5 Kg (Bulog)',
+                id: 'prod-beras-kita',
+                name: 'Beras Kita 5 Kg (Subsidi)',
                 category: 'Subsidi',
-                subsidyRule: 'NONE',
+                subsidyRule: 'BERAS_WEEKLY',
                 price: 62500,
                 stock: 48,
                 unit: 'Sak (5 Kg)',
-                image: createProductIllustration('#fffbeb', '#f59e0b', 'BERAS SPHP 5 KG', 'Tersedia Tanpa Batasan Kuota', 'beras')
+                image: createProductIllustration('#fffbeb', '#f59e0b', 'BERAS KITA 5 KG', 'Maks. 1 Pcs / NIK / 1 Minggu', 'beras')
             },
             {
                 id: 'prod-minyakita-1l',
-                name: 'Minyak Goreng MINYAKITA 1 Liter',
+                name: 'Minyak Goreng MINYAKITA 1 Liter (Subsidi)',
                 category: 'Subsidi',
-                subsidyRule: 'NONE',
+                subsidyRule: 'MINYAKITA_WEEKLY',
                 price: 15700,
                 stock: 60,
                 unit: 'Pouch (1 Liter)',
-                image: createProductIllustration('#fef2f2', '#ef4444', 'MINYAKITA 1 LITER', 'Tersedia Tanpa Batasan Kuota', 'minyak')
+                image: createProductIllustration('#fef2f2', '#ef4444', 'MINYAKITA 1 LITER', 'Maks. 1 Pcs / NIK / 1 Minggu', 'minyak')
             },
             {
                 id: 'prod-telur-1kg',
@@ -1080,6 +1088,77 @@
         let currentPublicCategory = 'Semua';
         let pendingConfirmCallback = null;
         let activeCheckedNik = null;
+
+        /**
+         * DETEKSI JENIS ATURAN SUBSIDI (LPG, MINYAKITA, BERAS KITA)
+         */
+        function getSubsidyRule(item) {
+            if (!item) return 'NONE';
+            const rule = String(item.subsidyRule || '').toUpperCase();
+            if (rule === 'LPG_WEEKLY' || rule === 'MINYAKITA_WEEKLY' || rule === 'BERAS_WEEKLY') {
+                return rule;
+            }
+            const name = String(item.productName || item.name || '').toLowerCase();
+            if (name.includes('lpg') || name.includes('gas 3') || name.includes('gas melon')) return 'LPG_WEEKLY';
+            if (name.includes('minyakita')) return 'MINYAKITA_WEEKLY';
+            if (name.includes('beras kita') || name.includes('beras sphp') || (item.category === 'Subsidi' && name.includes('beras'))) return 'BERAS_WEEKLY';
+            return 'NONE';
+        }
+
+        function isSubsidyItem(item) {
+            return getSubsidyRule(item) !== 'NONE';
+        }
+
+        function isLpgTransaction(item) {
+            return getSubsidyRule(item) === 'LPG_WEEKLY';
+        }
+
+        function getRuleMeta(rule) {
+            if (rule === 'LPG_WEEKLY') {
+                return {
+                    label: 'Gas LPG 3 Kg',
+                    shortLabel: 'LPG 3 Kg',
+                    quotaText: 'Maks. 1 tabung / 1 KK / 7 hari',
+                    unitText: 'tabung',
+                    colorClass: 'merah',
+                    badgeHtml: '<span class="inline-block px-2 py-0.5 rounded bg-merah-50 text-merah-700 border border-merah-200 text-[10px] font-bold uppercase">Subsidi LPG</span>'
+                };
+            }
+            if (rule === 'MINYAKITA_WEEKLY') {
+                return {
+                    label: 'MINYAKITA 1 Liter',
+                    shortLabel: 'MINYAKITA',
+                    quotaText: 'Maks. 1 pcs / 1 NIK KTP / 7 hari',
+                    unitText: 'pcs',
+                    colorClass: 'amber',
+                    badgeHtml: '<span class="inline-block px-2 py-0.5 rounded bg-amber-50 text-amber-700 border border-amber-200 text-[10px] font-bold uppercase">Subsidi Minyakita</span>'
+                };
+            }
+            if (rule === 'BERAS_WEEKLY') {
+                return {
+                    label: 'Beras Kita 5 Kg',
+                    shortLabel: 'Beras Kita',
+                    quotaText: 'Maks. 1 pcs (5 Kg) / 1 NIK KTP / 7 hari',
+                    unitText: 'pcs (5 Kg)',
+                    colorClass: 'emerald',
+                    badgeHtml: '<span class="inline-block px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-bold uppercase">Subsidi Beras Kita</span>'
+                };
+            }
+            return {
+                label: 'Barang Umum',
+                shortLabel: 'Umum',
+                quotaText: 'Tanpa batasan kuota',
+                unitText: 'pcs',
+                colorClass: 'slate',
+                badgeHtml: '<span class="inline-block px-2 py-0.5 rounded bg-slate-100 text-slate-600 text-[10px] font-semibold uppercase">Bebas Kuota</span>'
+            };
+        }
+
+        function isNikRegisteredForRule(nik, rule) {
+            const cleanNik = String(nik || '').trim();
+            if (!/^\d{16}$/.test(cleanNik)) return false;
+            return sales.some(s => getSubsidyRule(s) === rule && String(s.nik).trim() === cleanNik);
+        }
 
         /**
          * MESIN COUNTDOWN REAL-TIME (HARI, JAM, MENIT, DETIK)
@@ -1170,19 +1249,6 @@
             }, 1000);
         }
 
-        function isLpgTransaction(item) {
-            if (!item) return false;
-            if (item.subsidyRule === 'LPG_WEEKLY') return true;
-            const name = (item.productName || item.name || '').toLowerCase();
-            return name.includes('lpg') || name.includes('gas 3');
-        }
-
-        function isNikRegisteredForLpg(nik) {
-            const cleanNik = String(nik || '').trim();
-            if (!/^\d{16}$/.test(cleanNik)) return false;
-            return sales.some(s => isLpgTransaction(s) && String(s.nik).trim() === cleanNik);
-        }
-
         /**
          * INISIALISASI APLIKASI & SINKRONISASI CLOUD
          */
@@ -1226,11 +1292,10 @@
                 const result = await response.json();
 
                 if (result.status === 'success') {
-                    // 1. Sinkronkan Produk (Pastikan hanya Gas LPG 3 Kg yang memiliki aturan kuota)
                     if (Array.isArray(result.products) && result.products.length > 0) {
                         products = result.products.map(p => ({
                             ...p,
-                            subsidyRule: isLpgTransaction(p) ? 'LPG_WEEKLY' : 'NONE'
+                            subsidyRule: getSubsidyRule(p)
                         }));
                         saveProductsMetaToLocal();
                     } else {
@@ -1239,18 +1304,16 @@
                         }
                     }
 
-                    // 2. Sinkronkan Arsip Penjualan
                     if (Array.isArray(result.sales)) {
                         const localUnsynced = sales.filter(s => s.syncStatus !== 'SYNCED' && !result.sales.some(rs => rs.id === s.id));
                         sales = [...localUnsynced, ...result.sales].map(s => ({
                             ...s,
-                            subsidyRule: isLpgTransaction(s) ? 'LPG_WEEKLY' : 'NONE',
+                            subsidyRule: getSubsidyRule(s),
                             timestamp: getTransactionTimestampMs(s)
                         }));
                         saveSales();
                     }
 
-                    // 3. Sinkronkan Pop-up Brosur
                     if (result.brochure) {
                         brochureConfig = {
                             enabled: Boolean(result.brochure.enabled),
@@ -1319,7 +1382,7 @@
                 if (storedProducts) {
                     products = JSON.parse(storedProducts).map(p => ({
                         ...p,
-                        subsidyRule: isLpgTransaction(p) ? 'LPG_WEEKLY' : 'NONE'
+                        subsidyRule: getSubsidyRule(p)
                     }));
                 } else {
                     products = [...DEFAULT_PRODUCTS];
@@ -1330,7 +1393,7 @@
                 if (storedSales) {
                     sales = JSON.parse(storedSales).map(s => ({
                         ...s,
-                        subsidyRule: isLpgTransaction(s) ? 'LPG_WEEKLY' : 'NONE',
+                        subsidyRule: getSubsidyRule(s),
                         timestamp: getTransactionTimestampMs(s)
                     }));
                 } else {
@@ -1600,7 +1663,7 @@
         }
 
         /**
-         * PANEL PUBLIK WARGA: CEK MASA TUNGGU & STATUS NIK GAS LPG 3 KG
+         * PANEL PUBLIK WARGA: CEK MASA TUNGGU & KUOTA SUBSIDI (GAS, MINYAKITA, BERAS KITA)
          */
         async function handlePublicQuotaCheck(e) {
             e.preventDefault();
@@ -1635,6 +1698,90 @@
             renderPublicQuotaResult(nik);
         }
 
+        function renderPublicQuotaCard(rule, nikSales) {
+            const meta = getRuleMeta(rule);
+            const ruleSales = nikSales
+                .filter(s => getSubsidyRule(s) === rule)
+                .sort((a, b) => getTransactionTimestampMs(b) - getTransactionTimestampMs(a));
+
+            if (ruleSales.length === 0) {
+                return `
+                    <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="font-display font-bold text-sm text-slate-900">${meta.label}</span>
+                                <span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-bold">Tersedia</span>
+                            </div>
+                            <p class="text-[11px] text-slate-600 mb-3">${meta.quotaText}</p>
+                        </div>
+                        <div class="bg-white rounded-xl p-3 border border-emerald-200/80 text-center">
+                            <p class="text-xs font-bold text-emerald-700"><i class="ph-fill ph-check-circle"></i> Kuota Siap Dibeli</p>
+                            <p class="text-[10px] text-slate-500 mt-0.5">Belum ada pembelian tercatat</p>
+                        </div>
+                    </div>
+                `;
+            }
+
+            const latestTx = ruleSales[0];
+            const lastBuyMs = getTransactionTimestampMs(latestTx);
+            const unlockMs = lastBuyMs + SEVEN_DAYS_MS;
+            const remainingMs = unlockMs - Date.now();
+            const cd = formatCountdownDHMS(remainingMs);
+
+            if (!cd.expired) {
+                return `
+                    <div class="p-4 rounded-2xl bg-red-50/80 border-2 border-merah-200 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="font-display font-bold text-sm text-slate-900">${meta.label}</span>
+                                <span class="px-2 py-0.5 rounded-full bg-merah-100 text-merah-800 text-[10px] font-bold">Masa Tunggu</span>
+                            </div>
+                            <p class="text-[11px] text-slate-600 mb-3">${meta.quotaText}</p>
+                        </div>
+                        <div class="bg-white rounded-xl p-3 border border-merah-200/80">
+                            <div data-countdown-unlock="${unlockMs}" data-countdown-mode="public-box" class="grid grid-cols-4 gap-1.5 text-center">
+                                <div class="bg-merah-600 text-white rounded-lg py-1.5">
+                                    <span class="cd-days font-display font-extrabold text-base block leading-none">${cd.days}</span>
+                                    <span class="text-[9px] uppercase text-red-100 block mt-0.5">Hari</span>
+                                </div>
+                                <div class="bg-slate-900 text-white rounded-lg py-1.5">
+                                    <span class="cd-hours font-display font-extrabold text-base block leading-none">${String(cd.hours).padStart(2, '0')}</span>
+                                    <span class="text-[9px] uppercase text-slate-300 block mt-0.5">Jam</span>
+                                </div>
+                                <div class="bg-slate-900 text-white rounded-lg py-1.5">
+                                    <span class="cd-minutes font-display font-extrabold text-base block leading-none">${String(cd.minutes).padStart(2, '0')}</span>
+                                    <span class="text-[9px] uppercase text-slate-300 block mt-0.5">Mnt</span>
+                                </div>
+                                <div class="bg-slate-900 text-white rounded-lg py-1.5">
+                                    <span class="cd-seconds font-display font-extrabold text-base block leading-none">${String(cd.seconds).padStart(2, '0')}</span>
+                                    <span class="text-[9px] uppercase text-slate-300 block mt-0.5">Dtk</span>
+                                </div>
+                            </div>
+                            <p class="text-[10px] text-slate-500 text-center mt-2">
+                                Siap beli: <strong class="text-merah-700">${formatDateTimeIndo(unlockMs)}</strong>
+                            </p>
+                        </div>
+                    </div>
+                `;
+            }
+
+            return `
+                <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-2">
+                            <span class="font-display font-bold text-sm text-slate-900">${meta.label}</span>
+                            <span class="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-bold">Tersedia</span>
+                        </div>
+                        <p class="text-[11px] text-slate-600 mb-3">${meta.quotaText}</p>
+                    </div>
+                    <div class="bg-white rounded-xl p-3 border border-emerald-200/80 text-center">
+                        <p class="text-xs font-bold text-emerald-700"><i class="ph-fill ph-check-circle"></i> Kuota Siap Dibeli</p>
+                        <p class="text-[10px] text-slate-500 mt-0.5">Terakhir: ${formatDateTimeIndo(lastBuyMs, latestTx.date)}</p>
+                    </div>
+                </div>
+            `;
+        }
+
         function renderPublicQuotaResult(nik) {
             const unregisteredBox = document.getElementById('public-nik-unregistered');
             const resultBox = document.getElementById('public-quota-result');
@@ -1643,11 +1790,8 @@
             btnReset.classList.remove('hidden');
 
             const nikAllSales = sales.filter(s => String(s.nik).trim() === nik);
-            const lpgSalesForNik = nikAllSales
-                .filter(s => isLpgTransaction(s))
-                .sort((a, b) => getTransactionTimestampMs(b) - getTransactionTimestampMs(a));
 
-            if (lpgSalesForNik.length === 0) {
+            if (nikAllSales.length === 0) {
                 resultBox.classList.add('hidden');
                 document.getElementById('unregistered-nik-display').textContent = nik;
                 unregisteredBox.classList.remove('hidden');
@@ -1656,108 +1800,23 @@
 
             unregisteredBox.classList.add('hidden');
 
-            const latestLpgTx = lpgSalesForNik[0];
-            const displayName = latestLpgTx.buyerName || 'Konsumen Gas LPG 3 Kg';
-
-            document.getElementById('result-citizen-name').textContent = displayName;
+            const latestTx = nikAllSales[0];
+            document.getElementById('result-citizen-name').textContent = latestTx.buyerName || 'Konsumen KDMP Gedangan';
             document.getElementById('result-citizen-ids').textContent = `NIK: ${nik}`;
 
-            const now = Date.now();
-            const lastBuyMs = getTransactionTimestampMs(latestLpgTx);
-            const unlockMs = lastBuyMs + SEVEN_DAYS_MS;
-            const remainingMs = unlockMs - now;
-            const cd = formatCountdownDHMS(remainingMs);
-
-            const statusBox = document.getElementById('result-lpg-status-box');
-
-            if (!cd.expired) {
-                statusBox.innerHTML = `
-                    <div class="p-5 sm:p-6 rounded-2xl bg-red-50/80 border-2 border-merah-200 space-y-4">
-                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                            <div class="flex items-center gap-2.5">
-                                <div class="w-10 h-10 rounded-xl bg-merah-600 text-white flex items-center justify-center shrink-0">
-                                    <i class="ph-fill ph-hourglass-high text-xl"></i>
-                                </div>
-                                <div>
-                                    <span class="text-[11px] font-bold uppercase tracking-wider text-merah-700">Status Kuota Gas LPG 3 Kg</span>
-                                    <h5 class="font-display font-extrabold text-base sm:text-lg text-slate-900">Dalam Masa Tunggu (1 Tabung / 7 Hari)</h5>
-                                </div>
-                            </div>
-                            <span class="px-3 py-1 rounded-full bg-merah-100 text-merah-800 text-xs font-extrabold self-start sm:self-auto">
-                                Sisa Kuota Minggu Ini: 0 Tabung
-                            </span>
-                        </div>
-
-                        <div class="bg-white rounded-xl p-4 border border-merah-200/80">
-                            <p class="text-xs font-bold text-slate-500 uppercase tracking-wider text-center mb-3">
-                                Hitung Mundur Waktu Dapat Membeli Gas LPG 3 Kg Kembali
-                            </p>
-                            <div data-countdown-unlock="${unlockMs}" data-countdown-mode="public-box" class="grid grid-cols-4 gap-2 sm:gap-4 max-w-lg mx-auto text-center">
-                                <div class="bg-merah-600 text-white rounded-xl py-3 px-2 shadow-sm">
-                                    <span class="cd-days font-display font-extrabold text-2xl sm:text-3xl block leading-none">${cd.days}</span>
-                                    <span class="text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-red-100 mt-1 block">Hari</span>
-                                </div>
-                                <div class="bg-slate-900 text-white rounded-xl py-3 px-2 shadow-sm">
-                                    <span class="cd-hours font-display font-extrabold text-2xl sm:text-3xl block leading-none">${String(cd.hours).padStart(2, '0')}</span>
-                                    <span class="text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-slate-300 mt-1 block">Jam</span>
-                                </div>
-                                <div class="bg-slate-900 text-white rounded-xl py-3 px-2 shadow-sm">
-                                    <span class="cd-minutes font-display font-extrabold text-2xl sm:text-3xl block leading-none">${String(cd.minutes).padStart(2, '0')}</span>
-                                    <span class="text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-slate-300 mt-1 block">Menit</span>
-                                </div>
-                                <div class="bg-slate-900 text-white rounded-xl py-3 px-2 shadow-sm">
-                                    <span class="cd-seconds font-display font-extrabold text-2xl sm:text-3xl block leading-none">${String(cd.seconds).padStart(2, '0')}</span>
-                                    <span class="text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-slate-300 mt-1 block">Detik</span>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-slate-600 pt-1">
-                            <span>Pembelian terakhir: <strong>${formatDateTimeIndo(lastBuyMs, latestLpgTx.date)}</strong></span>
-                            <span>Dapat membeli kembali pada: <strong class="text-merah-700">${formatDateTimeIndo(unlockMs)}</strong></span>
-                        </div>
-                    </div>
-                `;
-            } else {
-                statusBox.innerHTML = `
-                    <div class="p-5 sm:p-6 rounded-2xl bg-emerald-50/80 border-2 border-emerald-200 space-y-4">
-                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-                            <div class="flex items-center gap-2.5">
-                                <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0">
-                                    <i class="ph-fill ph-check-circle text-xl"></i>
-                                </div>
-                                <div>
-                                    <span class="text-[11px] font-bold uppercase tracking-wider text-emerald-700">Status Kuota Gas LPG 3 Kg</span>
-                                    <h5 class="font-display font-extrabold text-base sm:text-lg text-slate-900">Kuota Tersedia (Siap Membeli 1 Tabung)</h5>
-                                </div>
-                            </div>
-                            <span class="px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold self-start sm:self-auto">
-                                Sisa Kuota: 1 Tabung / Minggu
-                            </span>
-                        </div>
-
-                        <div class="bg-white rounded-xl p-4 border border-emerald-200/80 text-center">
-                            <p class="font-mono font-bold text-sm sm:text-base text-emerald-700">
-                                0 Hari, 00 Jam, 00 Menit, 00 Detik — Masa Tunggu Selesai
-                            </p>
-                            <p class="text-xs text-slate-500 mt-1">
-                                Anda sudah dapat melakukan pembelian 1 tabung Gas LPG 3 Kg di Koperasi Desa Merah Putih Gedangan dengan membawa KTP asli.
-                            </p>
-                        </div>
-                    </div>
-                `;
-            }
+            const cardsGrid = document.getElementById('result-subsidy-cards-grid');
+            cardsGrid.innerHTML =
+                renderPublicQuotaCard('LPG_WEEKLY', nikAllSales) +
+                renderPublicQuotaCard('MINYAKITA_WEEKLY', nikAllSales) +
+                renderPublicQuotaCard('BERAS_WEEKLY', nikAllSales);
 
             document.getElementById('result-history-count').textContent = `${nikAllSales.length} Transaksi`;
             const tbody = document.getElementById('result-history-tbody');
 
             tbody.innerHTML = nikAllSales.map(tx => {
-                const isLpg = isLpgTransaction(tx);
-                const badgeCat = isLpg
-                    ? `<span class="inline-block px-2 py-0.5 rounded bg-merah-50 text-merah-700 border border-merah-200 text-[10px] font-bold uppercase mr-1">LPG 3 Kg</span>`
-                    : `<span class="inline-block px-2 py-0.5 rounded bg-slate-100 text-slate-600 text-[10px] font-semibold uppercase mr-1">Bebas Kuota</span>`;
-
-                const countdownInfo = isLpg
+                const rule = getSubsidyRule(tx);
+                const meta = getRuleMeta(rule);
+                const countdownInfo = rule !== 'NONE'
                     ? getQuotaCountdownBadge(tx)
                     : `<span class="text-[11px] text-emerald-700 font-medium">Tanpa Batasan Waktu</span>`;
 
@@ -1769,8 +1828,8 @@
                             <span class="text-[10px] font-mono text-slate-400">NIK: ${tx.nik}</span>
                         </td>
                         <td class="py-3 px-4">
-                            ${badgeCat}
-                            <span class="font-medium text-slate-800">${tx.productName}</span>
+                            ${meta.badgeHtml}
+                            <span class="font-medium text-slate-800 ml-1">${tx.productName}</span>
                         </td>
                         <td class="py-3 px-4 text-center font-bold text-slate-900">${tx.qty} pcs</td>
                         <td class="py-3 px-4">${countdownInfo}</td>
@@ -1894,9 +1953,7 @@
                 await fetch(SPREADSHEET_WEBAPP_URL, {
                     method: 'POST',
                     mode: 'no-cors',
-                    headers: {
-                        'Content-Type': 'text/plain;charset=utf-8'
-                    },
+                    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
                     body: JSON.stringify({
                         action: 'DELETE_SALE',
                         id: txId
@@ -2160,9 +2217,11 @@
                 if (p.category === 'Subsidi') catBadgeClass = 'bg-merah-600 text-white shadow-sm';
                 else if (p.category === 'Sembako') catBadgeClass = 'bg-blue-600 text-white shadow-sm';
 
+                const rule = getSubsidyRule(p);
+                const meta = getRuleMeta(rule);
                 let quotaHint = '';
-                if (isLpgTransaction(p)) {
-                    quotaHint = `<div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center gap-1.5 text-[11px] font-medium text-merah-700"><i class="ph-fill ph-shield-warning"></i> Maks. 1 tabung / 1 NIK / 7 hari</div>`;
+                if (rule !== 'NONE') {
+                    quotaHint = `<div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center gap-1.5 text-[11px] font-medium text-merah-700"><i class="ph-fill ph-shield-warning"></i> ${meta.quotaText}</div>`;
                 } else {
                     quotaHint = `<div class="mt-3 pt-2.5 border-t border-slate-100 flex items-center gap-1.5 text-[11px] font-medium text-emerald-700"><i class="ph-fill ph-check-circle"></i> Bebas beli tanpa batasan kuota</div>`;
                 }
@@ -2255,9 +2314,10 @@
                 if (p.stock <= 0) stockColor = 'text-merah-600 bg-merah-50 border-merah-200';
                 else if (p.stock <= 10) stockColor = 'text-amber-700 bg-amber-50 border-amber-200';
 
-                const isLpg = isLpgTransaction(p);
-                const ruleText = isLpg
-                    ? 'Dibatasi: Max 1 Tabung / NIK / 7 Hari'
+                const rule = getSubsidyRule(p);
+                const meta = getRuleMeta(rule);
+                const ruleText = rule !== 'NONE'
+                    ? `Dibatasi: ${meta.quotaText}`
                     : 'Tanpa Batasan (Bebas Beli)';
 
                 const imgSrc = p.image || 'https://placehold.co/400x260/fee2e2/991b1b?text=Memuat+Foto...';
@@ -2273,7 +2333,7 @@
                         <div class="p-5 flex-1 flex flex-col justify-between">
                             <div>
                                 <h4 class="font-display font-bold text-slate-900 text-base">${p.name}</h4>
-                                <p class="text-xs ${isLpg ? 'text-merah-600 font-semibold' : 'text-emerald-700'} mt-1">${ruleText}</p>
+                                <p class="text-xs ${rule !== 'NONE' ? 'text-merah-600 font-semibold' : 'text-emerald-700'} mt-1">${ruleText}</p>
                                 
                                 <div class="mt-4 flex items-center justify-between bg-slate-50 p-3 rounded-xl border border-slate-100">
                                     <div>
@@ -2316,7 +2376,7 @@
                 document.getElementById('prod-id').value = prod.id;
                 document.getElementById('prod-name').value = prod.name;
                 document.getElementById('prod-category').value = prod.category;
-                document.getElementById('prod-subsidy-rule').value = isLpgTransaction(prod) ? 'LPG_WEEKLY' : 'NONE';
+                document.getElementById('prod-subsidy-rule').value = getSubsidyRule(prod);
                 document.getElementById('prod-price').value = prod.price;
                 document.getElementById('prod-stock').value = prod.stock;
                 document.getElementById('prod-unit').value = prod.unit || '';
@@ -2383,9 +2443,10 @@
             const id = document.getElementById('prod-id').value;
             const name = document.getElementById('prod-name').value.trim();
             const category = document.getElementById('prod-category').value;
-            const isLpgName = name.toLowerCase().includes('lpg') || name.toLowerCase().includes('gas 3');
             const selectedRule = document.getElementById('prod-subsidy-rule').value;
-            const subsidyRule = (selectedRule === 'LPG_WEEKLY' || isLpgName) ? 'LPG_WEEKLY' : 'NONE';
+            const subsidyRule = selectedRule !== 'NONE'
+                ? selectedRule
+                : getSubsidyRule({ name, category, subsidyRule: 'NONE' });
             const price = parseInt(document.getElementById('prod-price').value, 10) || 0;
             const stock = parseInt(document.getElementById('prod-stock').value, 10) || 0;
             const unit = document.getElementById('prod-unit').value.trim() || 'Pcs';
@@ -2449,7 +2510,7 @@
         }
 
         /**
-         * DASHBOARD ADMIN: PENCATATAN PENJUALAN & VALIDASI KUOTA GAS LPG 3 KG (BERBASIS NIK)
+         * DASHBOARD ADMIN: PENCATATAN PENJUALAN & VALIDASI KUOTA SUBSIDI (BERBASIS NIK)
          */
         function handleDigitInput(input, counterId) {
             input.value = input.value.replace(/\D/g, '').slice(0, 16);
@@ -2465,24 +2526,27 @@
             const filterSelect = document.getElementById('sales-filter-product');
             const currentVal = select.value;
 
-            // UPDATE: Pilihan barang di form Catat Penjualan HANYA Gas LPG 3 Kg saja
-            const lpgProducts = products.filter(p => isLpgTransaction(p));
+            // Tampilkan Gas LPG 3 Kg, Beras Kita (Subsidi), dan MINYAKITA (Subsidi)
+            const subsidyProducts = products.filter(p => isSubsidyItem(p));
 
-            if (lpgProducts.length > 0) {
-                select.innerHTML = lpgProducts.map(p => {
-                    return `<option value="${p.id}">[SUBSIDI - WAJIB NIK] ${p.name} — ${formatRupiah(p.price)} (Sisa: ${p.stock})</option>`;
+            if (subsidyProducts.length > 0) {
+                select.innerHTML = subsidyProducts.map(p => {
+                    const meta = getRuleMeta(getSubsidyRule(p));
+                    return `<option value="${p.id}">[SUBSIDI - ${meta.shortLabel.toUpperCase()}] ${p.name} — ${formatRupiah(p.price)} (Sisa: ${p.stock})</option>`;
                 }).join('');
-                if (currentVal && lpgProducts.some(p => p.id === currentVal)) {
+                if (currentVal && subsidyProducts.some(p => p.id === currentVal)) {
                     select.value = currentVal;
                 }
             } else {
-                select.innerHTML = `<option value="">Produk Gas LPG 3 Kg belum tersedia</option>`;
+                select.innerHTML = `<option value="">Produk Subsidi (Gas LPG / Beras Kita / Minyakita) belum tersedia</option>`;
             }
 
             const currentFilterVal = filterSelect.value;
             filterSelect.innerHTML = `
                 <option value="ALL">Semua Jenis Barang</option>
                 <option value="LPG_ONLY">Hanya Gas LPG 3 Kg</option>
+                <option value="MINYAKITA_ONLY">Hanya MINYAKITA</option>
+                <option value="BERAS_ONLY">Hanya Beras Kita</option>
                 ${products.map(p => `<option value="${p.id}">${p.name}</option>`).join('')}
             `;
             if (currentFilterVal) filterSelect.value = currentFilterVal;
@@ -2517,44 +2581,47 @@
                 };
             }
 
-            if (isLpgTransaction(product)) {
+            const rule = getSubsidyRule(product);
+            if (rule !== 'NONE') {
+                const meta = getRuleMeta(rule);
+
                 if (!/^\d{16}$/.test(nik)) {
                     return {
                         valid: false,
                         title: 'NIK Wajib Diisi 16 Digit',
-                        message: 'Pembelian Gas LPG 3 Kg wajib menggunakan 16 digit Nomor Induk Kependudukan (NIK).'
+                        message: `Pembelian ${meta.label} wajib menggunakan 16 digit Nomor Induk Kependudukan (NIK).`
                     };
                 }
 
                 if (qty > 1) {
                     return {
                         valid: false,
-                        title: 'Melebihi Kuota Maksimal (1 Tabung / NIK / Minggu)',
-                        message: 'Setiap 1 NIK hanya diperbolehkan membeli maksimal 1 tabung Gas LPG 3 Kg dalam 1 minggu (7 hari).'
+                        title: `Melebihi Kuota Maksimal (${meta.quotaText})`,
+                        message: `Setiap pembelian ${meta.label} dibatasi maksimal 1 ${meta.unitText} dalam 1 minggu (7 hari).`
                     };
                 }
 
                 const targetMs = getTransactionCheckTimestampMs(txDateStr);
-                const recentLpgTx = sales
+                const recentTx = sales
                     .filter(s => {
-                        if (!isLpgTransaction(s) || String(s.nik).trim() !== nik) return false;
+                        if (getSubsidyRule(s) !== rule || String(s.nik).trim() !== nik) return false;
                         const sMs = getTransactionTimestampMs(s);
                         return Math.abs(targetMs - sMs) < SEVEN_DAYS_MS;
                     })
                     .sort((a, b) => getTransactionTimestampMs(b) - getTransactionTimestampMs(a));
 
-                const alreadyBought = recentLpgTx.reduce((sum, item) => sum + item.qty, 0);
+                const alreadyBought = recentTx.reduce((sum, item) => sum + item.qty, 0);
 
                 if (alreadyBought + qty > 1) {
-                    const lastTx = recentLpgTx[0];
+                    const lastTx = recentTx[0];
                     const lastMs = getTransactionTimestampMs(lastTx);
                     const unlockMs = lastMs + SEVEN_DAYS_MS;
                     const rem = formatCountdownDHMS(unlockMs - Date.now());
                     return {
                         valid: false,
                         unlockMs,
-                        title: 'Kuota Gas LPG 3 Kg Habis (1 Tabung / NIK / 1 Minggu)',
-                        message: `NIK ${nik} (a.n. ${lastTx.buyerName}) sudah membeli ${alreadyBought} tabung pada ${formatDateTimeIndo(lastMs, lastTx.date)}. Sisa waktu tunggu: ${rem.text}.`
+                        title: `Kuota ${meta.label} Habis (${meta.quotaText})`,
+                        message: `NIK ${nik} (a.n. ${lastTx.buyerName}) sudah membeli ${alreadyBought} ${meta.unitText} pada ${formatDateTimeIndo(lastMs, lastTx.date)}. Sisa waktu tunggu: ${rem.text}.`
                     };
                 }
             }
@@ -2588,25 +2655,27 @@
 
             document.getElementById('sale-total-price').textContent = formatRupiah(product.price * Math.max(0, qty));
 
-            if (isLpgTransaction(product)) {
+            const rule = getSubsidyRule(product);
+            const meta = getRuleMeta(rule);
+
+            if (rule !== 'NONE') {
                 nikInput.required = true;
                 nikLabel.innerHTML = 'Nomor NIK KTP (16 Digit) <span class="text-merah-600">*</span>';
-                nikHelper.textContent = 'Wajib diisi 16 digit NIK untuk validasi kuota Gas LPG 3 Kg (1 tabung / 7 hari).';
+                nikHelper.textContent = `Wajib diisi 16 digit NIK untuk validasi kuota ${meta.label} (${meta.quotaText}).`;
 
                 indicator.classList.remove('hidden');
                 if (nik.length === 16) {
-                    const existingLpgTx = sales
-                        .filter(s => isLpgTransaction(s) && String(s.nik).trim() === nik)
+                    const existingTx = sales
+                        .filter(s => getSubsidyRule(s) === rule && String(s.nik).trim() === nik)
                         .sort((a, b) => getTransactionTimestampMs(b) - getTransactionTimestampMs(a));
-                    const isRegistered = existingLpgTx.length > 0;
+                    const isRegistered = existingTx.length > 0;
                     const check = validateSubsidyQuota(product, nik, qty, dateStr);
 
                     if (isRegistered) {
-                        // NIK sudah pernah terdaftar di KDMP Gedangan
                         verifyBox.classList.add('hidden');
                         if (verifyCheckbox) verifyCheckbox.checked = false;
 
-                        const lastBuyerName = existingLpgTx[0].buyerName || '-';
+                        const lastBuyerName = existingTx[0].buyerName || '-';
 
                         if (check.valid) {
                             indicator.className = 'rounded-xl p-3.5 text-xs border bg-emerald-50 border-emerald-200 text-emerald-800';
@@ -2614,8 +2683,8 @@
                                 <div class="flex items-start gap-2">
                                     <i class="ph-fill ph-check-circle text-emerald-600 text-lg shrink-0 mt-0.5"></i>
                                     <div>
-                                        <span class="font-bold block">Pelanggan Sudah Pernah Mendaftar di KDMP Gedangan untuk Pembelian Gas LPG 3 Kg</span>
-                                        <span class="mt-0.5 block">Nama terdaftar: <strong>${lastBuyerName}</strong> • NIK <strong>${nik}</strong> memenuhi syarat kuota (tersedia 1 tabung / minggu).</span>
+                                        <span class="font-bold block">Pelanggan Sudah Terdaftar (${meta.label})</span>
+                                        <span class="mt-0.5 block">Nama terdaftar: <strong>${lastBuyerName}</strong> • NIK <strong>${nik}</strong> memenuhi syarat kuota (tersedia 1 ${meta.unitText} / minggu).</span>
                                     </div>
                                 </div>`;
                         } else {
@@ -2627,22 +2696,20 @@
                                 <div class="flex items-start gap-2">
                                     <i class="ph-fill ph-warning-circle text-merah-600 text-lg shrink-0 mt-0.5"></i>
                                     <div>
-                                        <span class="font-bold block text-merah-800">Pelanggan Sudah Pernah Mendaftar di KDMP Gedangan untuk Pembelian Gas LPG 3 Kg</span>
-                                        <span class="font-semibold block mt-0.5">${check.title}</span>
+                                        <span class="font-bold block text-merah-800">${check.title}</span>
                                         <span class="mt-0.5 block">${check.message}</span>
                                         ${countdownPart}
                                     </div>
                                 </div>`;
                         }
                     } else {
-                        // NIK belum ada data -> minta admin verifikasi centang pembelian pertama kali
                         indicator.className = 'rounded-xl p-3.5 text-xs border bg-blue-50 border-blue-200 text-blue-900';
                         indicator.innerHTML = `
                             <div class="flex items-start gap-2">
                                 <i class="ph-fill ph-user-plus text-blue-600 text-lg shrink-0 mt-0.5"></i>
                                 <div>
-                                    <span class="font-bold block">Data NIK Belum Ada di KDMP Gedangan</span>
-                                    <span class="mt-0.5 block">NIK <strong>${nik}</strong> belum pernah tercatat untuk pembelian Gas LPG 3 Kg. Silakan centang verifikasi pembelian pertama di bawah ini untuk melanjutkan.</span>
+                                    <span class="font-bold block">Data NIK Belum Ada untuk ${meta.label}</span>
+                                    <span class="mt-0.5 block">NIK <strong>${nik}</strong> belum pernah tercatat untuk pembelian ${meta.label}. Silakan centang verifikasi pembelian pertama di bawah ini untuk melanjutkan.</span>
                                 </div>
                             </div>`;
 
@@ -2652,14 +2719,14 @@
                     verifyBox.classList.add('hidden');
                     if (verifyCheckbox) verifyCheckbox.checked = false;
                     indicator.className = 'rounded-xl p-3.5 text-xs border bg-amber-50 border-amber-200 text-amber-800';
-                    indicator.innerHTML = `<div class="flex items-center gap-2 font-medium"><i class="ph-fill ph-info text-amber-600 text-base"></i> Aturan Gas LPG 3 Kg: Maksimal <strong>1 tabung per 1 NIK dalam 1 minggu (7 hari)</strong>. Masukkan 16 digit NIK untuk mengecek status pendaftaran &amp; kuota.</div>`;
+                    indicator.innerHTML = `<div class="flex items-center gap-2 font-medium"><i class="ph-fill ph-info text-amber-600 text-base"></i> Aturan ${meta.label}: <strong>${meta.quotaText}</strong>. Masukkan 16 digit NIK untuk mengecek kuota.</div>`;
                 }
             } else {
                 verifyBox.classList.add('hidden');
                 if (verifyCheckbox) verifyCheckbox.checked = false;
                 nikInput.required = false;
                 nikLabel.innerHTML = 'Nomor NIK KTP (Opsional)';
-                nikHelper.textContent = 'Beras SPHP, MINYAKITA, dan sembako lainnya bebas dibeli tanpa batasan NIK.';
+                nikHelper.textContent = 'Barang umum bebas dibeli tanpa batasan NIK.';
                 indicator.className = 'rounded-xl p-3 text-xs border bg-emerald-50/70 border-emerald-200 text-emerald-800';
                 indicator.classList.remove('hidden');
                 indicator.innerHTML = `<div class="flex items-center gap-2 font-semibold"><i class="ph-fill ph-check-circle text-emerald-600 text-base"></i> Barang ini dijual bebas tanpa pembatasan kuota pembelian.</div>`;
@@ -2683,27 +2750,27 @@
             const productIndex = products.findIndex(p => p.id === productId);
             if (productIndex === -1) return;
             const product = products[productIndex];
-            const isLpg = isLpgTransaction(product);
+            const rule = getSubsidyRule(product);
+            const meta = getRuleMeta(rule);
 
-            if (isLpg && !/^\d{16}$/.test(nik)) {
+            if (rule !== 'NONE' && !/^\d{16}$/.test(nik)) {
                 alertTitle.textContent = 'Format Nomor NIK Tidak Valid';
-                alertMsg.textContent = 'Nomor Induk Kependudukan (NIK) wajib terdiri dari tepat 16 digit angka untuk pembelian Gas LPG 3 Kg.';
+                alertMsg.textContent = `Nomor Induk Kependudukan (NIK) wajib terdiri dari tepat 16 digit angka untuk pembelian ${meta.label}.`;
                 alertBox.classList.remove('hidden');
                 return;
             }
 
             if (qty <= 0) {
                 alertTitle.textContent = 'Jumlah Tidak Valid';
-                alertMsg.textContent = 'Jumlah pembelian minimal 1 tabung.';
+                alertMsg.textContent = 'Jumlah pembelian minimal 1.';
                 alertBox.classList.remove('hidden');
                 return;
             }
 
-            // Wajib verifikasi centang jika NIK belum ada data di KDMP Gedangan
-            if (isLpg && !isNikRegisteredForLpg(nik)) {
+            if (rule !== 'NONE' && !isNikRegisteredForRule(nik, rule)) {
                 if (!verifyCheckbox || !verifyCheckbox.checked) {
                     alertTitle.textContent = 'Wajib Verifikasi Pembelian Pertama';
-                    alertMsg.textContent = `Data NIK ${nik} belum ada di KDMP Gedangan. Harap centang kotak verifikasi pembelian pertama di KDMP Gedangan terlebih dahulu sebelum menyimpan transaksi.`;
+                    alertMsg.textContent = `Data NIK ${nik} belum ada di KDMP Gedangan untuk ${meta.label}. Harap centang kotak verifikasi pembelian pertama terlebih dahulu sebelum menyimpan transaksi.`;
                     alertBox.classList.remove('hidden');
                     showToast('Perlu Verifikasi Centang', 'Centang verifikasi pembelian pertama untuk NIK baru.', 'warning');
                     return;
@@ -2733,7 +2800,7 @@
                 productId: product.id,
                 productName: product.name,
                 category: product.category,
-                subsidyRule: isLpg ? 'LPG_WEEKLY' : 'NONE',
+                subsidyRule: rule,
                 qty,
                 unitPrice: product.price,
                 totalPrice: product.price * qty,
@@ -2788,7 +2855,8 @@
         }
 
         function getQuotaCountdownBadge(tx) {
-            if (!isLpgTransaction(tx)) {
+            const rule = getSubsidyRule(tx);
+            if (rule === 'NONE') {
                 return `<span class="inline-flex items-center gap-1 mt-1 px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[10px] font-medium">Bebas Kuota</span>`;
             }
 
@@ -2823,20 +2891,25 @@
             const nowMs = Date.now();
             const lpg7DaysQty = sales
                 .filter(s => {
-                    if (!isLpgTransaction(s)) return false;
+                    if (getSubsidyRule(s) !== 'LPG_WEEKLY') return false;
                     const diffMs = nowMs - getTransactionTimestampMs(s);
                     return diffMs >= 0 && diffMs < SEVEN_DAYS_MS;
                 })
                 .reduce((sum, s) => sum + s.qty, 0);
 
-            const nonLpgTodayQty = todaySales
-                .filter(s => !isLpgTransaction(s))
+            const otherSub7DaysQty = sales
+                .filter(s => {
+                    const r = getSubsidyRule(s);
+                    if (r !== 'MINYAKITA_WEEKLY' && r !== 'BERAS_WEEKLY') return false;
+                    const diffMs = nowMs - getTransactionTimestampMs(s);
+                    return diffMs >= 0 && diffMs < SEVEN_DAYS_MS;
+                })
                 .reduce((sum, s) => sum + s.qty, 0);
 
             document.getElementById('sales-stat-count').textContent = `${todaySales.length} Transaksi`;
             document.getElementById('sales-stat-revenue').textContent = formatRupiah(todayRevenue);
             document.getElementById('sales-stat-lpg').textContent = `${lpg7DaysQty} Tabung`;
-            document.getElementById('sales-stat-sembako').textContent = `${nonLpgTodayQty} Pcs`;
+            document.getElementById('sales-stat-sembako').textContent = `${otherSub7DaysQty} Pcs`;
 
             const searchQuery = (document.getElementById('sales-search')?.value || '').toLowerCase().trim();
             const productFilter = document.getElementById('sales-filter-product')?.value || 'ALL';
@@ -2848,9 +2921,14 @@
                     String(s.nik || '').includes(searchQuery) ||
                     s.productName.toLowerCase().includes(searchQuery);
 
+                const rule = getSubsidyRule(s);
                 let matchProduct = true;
                 if (productFilter === 'LPG_ONLY') {
-                    matchProduct = isLpgTransaction(s);
+                    matchProduct = rule === 'LPG_WEEKLY';
+                } else if (productFilter === 'MINYAKITA_ONLY') {
+                    matchProduct = rule === 'MINYAKITA_WEEKLY';
+                } else if (productFilter === 'BERAS_ONLY') {
+                    matchProduct = rule === 'BERAS_WEEKLY';
                 } else if (productFilter !== 'ALL') {
                     matchProduct = s.productId === productFilter;
                 }
@@ -2875,10 +2953,8 @@
             }
 
             tbody.innerHTML = filteredSales.map(s => {
-                const isLpg = isLpgTransaction(s);
-                const subBadge = isLpg
-                    ? `<span class="inline-block px-2 py-0.5 rounded bg-merah-50 text-merah-700 border border-merah-200 text-[10px] font-bold uppercase">Subsidi LPG</span>`
-                    : `<span class="inline-block px-2 py-0.5 rounded bg-slate-100 text-slate-600 text-[10px] font-semibold uppercase">${s.category}</span>`;
+                const rule = getSubsidyRule(s);
+                const meta = getRuleMeta(rule);
 
                 let syncBadge = `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[10px] font-bold"><i class="ph-bold ph-cloud-check"></i> Tersimpan</span>`;
                 if (s.syncStatus === 'PENDING') {
@@ -2887,7 +2963,7 @@
                     syncBadge = `<button onclick="retrySyncTransaction('${s.id}')" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-merah-700 hover:bg-red-100 border border-red-200 text-[10px] font-bold transition"><i class="ph-bold ph-arrows-clockwise"></i> Sync Ulang</button>`;
                 }
 
-                const nikDisplay = (s.nik && s.nik !== '-') ? `NIK: ${s.nik}` : 'Tanpa NIK (Non-LPG)';
+                const nikDisplay = (s.nik && s.nik !== '-') ? `NIK: ${s.nik}` : 'Tanpa NIK';
 
                 return `
                     <tr class="hover:bg-slate-50/80 transition">
@@ -2903,7 +2979,7 @@
                         </td>
                         <td class="py-3.5 px-4 align-top">
                             <div class="flex items-center gap-1.5 mb-1">
-                                ${subBadge}
+                                ${meta.badgeHtml}
                                 <span class="text-xs font-bold text-slate-700">× ${s.qty}</span>
                             </div>
                             <p class="text-xs font-medium text-slate-800">${s.productName}</p>
